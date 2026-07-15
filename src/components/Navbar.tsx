@@ -1,4 +1,4 @@
-import { RefObject } from "react";
+import type { RefObject } from "react";
 import MercedesLogoPNG from "../assets/mercedes2.png";
 
 const ArrowDiagonal = () => (
@@ -14,7 +14,7 @@ const ArrowDiagonal = () => (
 );
 
 interface NavbarProps {
-  navRef:    RefObject<HTMLElement>;
+  navRef:    RefObject<HTMLElement | null>;
   brandName: string;
   ctaLabel:  string;
   ctaHref:   string;

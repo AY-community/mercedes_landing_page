@@ -1,18 +1,16 @@
-import { RefObject } from "react";
+import type { RefObject } from "react";
 import FooterBG from "../assets/footer.webp";
 
 interface SiteFooterProps {
-  footerRef:   RefObject<HTMLElement>;
-  wordmarkRef: RefObject<HTMLHeadingElement>;
-  taglineRef:  RefObject<HTMLParagraphElement>;
-  ruleRef:     RefObject<HTMLDivElement>;
-  yearRef:     RefObject<HTMLSpanElement>;
+  footerRef:   RefObject<HTMLElement | null>;
+  wordmarkRef: RefObject<HTMLHeadingElement | null>;
+  ruleRef:     RefObject<HTMLDivElement | null>;
+  yearRef:     RefObject<HTMLSpanElement | null>;
 }
 
 export default function SiteFooter({
   footerRef,
   wordmarkRef,
-  taglineRef,
   ruleRef,
   yearRef,
 }: SiteFooterProps) {

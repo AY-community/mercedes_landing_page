@@ -1,4 +1,4 @@
-import { RefObject } from "react";
+import type { RefObject } from "react";
 import MercedesLogoPNG from "../assets/mercedes2.png";
 import FooterBG        from "../assets/footer.webp";
 
@@ -10,14 +10,14 @@ interface CarCard {
 }
 
 interface CarsSectionProps {
-  carsSectionRef:      RefObject<HTMLElement>;
-  carsLeftRef:         RefObject<HTMLDivElement>;
-  carsRightRef:        RefObject<HTMLDivElement>;
+  carsSectionRef:      RefObject<HTMLElement | null>;
+  carsLeftRef:         RefObject<HTMLDivElement | null>;
+  carsRightRef:        RefObject<HTMLDivElement | null>;
   carsCardRefs:        RefObject<(HTMLDivElement | null)[]>;
   carsHeadingRefs:     RefObject<(HTMLHeadingElement | null)[]>;
-  carsFifthRef:        RefObject<HTMLDivElement>;
-  carsFifthStarRef:    RefObject<HTMLImageElement>;
-  carsProgressFillRef: RefObject<HTMLDivElement>;
+  carsFifthRef:        RefObject<HTMLDivElement | null>;
+  carsFifthStarRef:    RefObject<HTMLImageElement | null>;
+  carsProgressFillRef: RefObject<HTMLDivElement | null>;
   carsIndicatorRefs:   RefObject<(HTMLDivElement | null)[]>;
   cards:               CarCard[];
 }

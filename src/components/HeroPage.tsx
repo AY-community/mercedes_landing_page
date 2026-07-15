@@ -1,4 +1,5 @@
-import { useRef, useEffect, useState, useCallback, ReactNode } from "react";
+import { useRef, useEffect, useState, useCallback } from "react";
+import type { ReactNode } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import MercedesLogoPNG from "../assets/mercedes2.png";
@@ -9,7 +10,7 @@ import {
   INVERT_PX, MARQUEE_PX, REPEAT, FADE_FRAMES,
   TAPE_TOTAL, T_TAPES_END, T_S1_END, T_TR1_END,
   T_S2_END, T_TR2_END, T_S3_END,
-  CARS_ORIG_PX, CARS_FIFTH_PX, CARS_TOTAL,
+  CARS_ORIG_PX, CARS_TOTAL,
   CAPTIONS, SLIDES, CAR_CARDS,
   getFrameSrc,
 } from "../constants/hero";
@@ -890,7 +891,6 @@ export default function HeroPage({ line1, line2, subCopy }: HeroPageProps) {
         <SiteFooter
           footerRef={footerRef}
           wordmarkRef={footerWordmarkRef}
-          taglineRef={footerTaglineRef}
           ruleRef={footerRuleRef}
           yearRef={footerYearRef}
         />

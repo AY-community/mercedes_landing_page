@@ -1,5 +1,5 @@
 
-import { RefObject, ReactNode } from "react";
+import type { RefObject, ReactNode } from "react";
 
 interface Slide {
   eyebrow:  string;
@@ -10,9 +10,9 @@ interface Slide {
 }
 
 interface TapeSectionProps {
-  vsectionRef:      RefObject<HTMLElement>;
-  tapeTopRef:       RefObject<HTMLDivElement>;
-  tapeBotRef:       RefObject<HTMLDivElement>;
+  vsectionRef:      RefObject<HTMLElement | null>;
+  tapeTopRef:       RefObject<HTMLDivElement | null>;
+  tapeBotRef:       RefObject<HTMLDivElement | null>;
   slideTextRefs:    RefObject<(HTMLDivElement | null)[]>;
   slideImgRefs:     RefObject<(HTMLDivElement | null)[]>;
   slideEyebrowRefs: RefObject<(HTMLParagraphElement | null)[]>;

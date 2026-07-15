@@ -1,20 +1,20 @@
-import { RefObject } from "react";
+import type { RefObject } from "react";
 
 interface WordsLayerProps {
-  invertRef:        RefObject<HTMLDivElement>;
-  glowRef:          RefObject<HTMLDivElement>;
-  singleStackRef:   RefObject<HTMLDivElement>;
-  speedSingleRef:   RefObject<HTMLDivElement>;
-  elegantSingleRef: RefObject<HTMLDivElement>;
-  luxurySingleRef:  RefObject<HTMLDivElement>;
+  invertRef:        RefObject<HTMLDivElement | null>;
+  glowRef:          RefObject<HTMLDivElement | null>;
+  singleStackRef:   RefObject<HTMLDivElement | null>;
+  speedSingleRef:   RefObject<HTMLDivElement | null>;
+  elegantSingleRef: RefObject<HTMLDivElement | null>;
+  luxurySingleRef:  RefObject<HTMLDivElement | null>;
   speedLetters:     RefObject<(HTMLSpanElement | null)[]>;
   luxuryLetters:    RefObject<(HTMLSpanElement | null)[]>;
-  speedMarqRef:     RefObject<HTMLDivElement>;
-  elegantMarqRef:   RefObject<HTMLDivElement>;
-  luxuryMarqRef:    RefObject<HTMLDivElement>;
-  speedTrackRef:    RefObject<HTMLDivElement>;
-  elegantTrackRef:  RefObject<HTMLDivElement>;
-  luxuryTrackRef:   RefObject<HTMLDivElement>;
+  speedMarqRef:     RefObject<HTMLDivElement | null>;
+  elegantMarqRef:   RefObject<HTMLDivElement | null>;
+  luxuryMarqRef:    RefObject<HTMLDivElement | null>;
+  speedTrackRef:    RefObject<HTMLDivElement | null>;
+  elegantTrackRef:  RefObject<HTMLDivElement | null>;
+  luxuryTrackRef:   RefObject<HTMLDivElement | null>;
   makeTrack:        (word: string) => string;
 }
 

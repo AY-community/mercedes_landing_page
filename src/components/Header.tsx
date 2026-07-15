@@ -1,7 +1,7 @@
-import React, { forwardRef } from 'react';
+import { forwardRef } from 'react';
 import MercedesStar from './MercedesStar';
 
-const Header = forwardRef<HTMLElement>((props, ref) => {
+const Header = forwardRef<HTMLElement>((_props, ref) => {
   return (
     <header className="header" ref={ref}>
       {/* Left: Creator Button */}

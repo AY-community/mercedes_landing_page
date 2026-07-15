@@ -1,4 +1,4 @@
-import { RefObject } from "react";
+import type { RefObject } from "react";
 
 interface Caption {
   id:        number;
@@ -6,15 +6,15 @@ interface Caption {
   toFrame:   number;
   label:     string;
   body:      string;
-  position:  Record<string, string>;
+  position:  Record<string, string | undefined>;
   align:     "left" | "right";
 }
 
 interface HeroCardProps {
-  cardRef:     RefObject<HTMLDivElement>;
-  canvasRef:   RefObject<HTMLCanvasElement>;
-  headlineRef: RefObject<HTMLHeadingElement>;
-  subRef:      RefObject<HTMLDivElement>;
+  cardRef:     RefObject<HTMLDivElement | null>;
+  canvasRef:   RefObject<HTMLCanvasElement | null>;
+  headlineRef: RefObject<HTMLHeadingElement | null>;
+  subRef:      RefObject<HTMLDivElement | null>;
   captionRefs: RefObject<(HTMLDivElement | null)[]>;
   captions:    Caption[];
   line1:       string;
