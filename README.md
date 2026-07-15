@@ -9,6 +9,8 @@
 
 ---
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://mercedes-landing-page-phi.vercel.app/)
+
 [![React](https://img.shields.io/badge/React_19-black?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org)
 [![GSAP](https://img.shields.io/badge/GSAP_ScrollTrigger-black?style=flat-square&logo=greensock&logoColor=88CE02)](https://gsap.com)
