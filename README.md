@@ -107,7 +107,7 @@ It's closer to an interactive film than a website.
 
 <div align="center">
 
-*Vibe coded. Scroll responsibly.*
+*art of coding , Scroll responsibly.*
 
 **⟡**
 
